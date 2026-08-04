@@ -1,6 +1,6 @@
 {
   "projects": {
-    "default": "REPLACE_WITH_FIREBASE_PROJECT_ID"
+    "default": "garage-boilerplate-basic-4ce51"
   },
   "targets": {},
   "etags": {}
